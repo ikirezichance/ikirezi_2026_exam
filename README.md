@@ -29,6 +29,17 @@ node server.js
 ```
 This will start the server on port 3000. You can then access the calculator by visiting on your webserver or http://localhost:3000 in your web browser.
 
+## Run with Docker
+
+Build and start the app from the project directory:
+
+```bash
+docker build -t bmi-calculator .
+docker run --rm -p 3004:3004 bmi-calculator
+```
+
+Open http://localhost:3000 in your browser.
+
 ## Developer
 
 This project was developed by JashGro. If you have any questions or comments, feel free to contact me at http://bit.ly/jashgro.
